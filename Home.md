@@ -1,0 +1,2 @@
+Welcome to the monthCalendar wiki!
+This app create a calendar view for given date range.this calendar is configurable. One can pass date range to display calendar for that month and a date array to disable dates on calendar, and amount/text to display with each enabled date block for weekday and weekend. 
